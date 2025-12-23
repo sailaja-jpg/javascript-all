@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script>
+        let info=getElementsByClassName("info");
+        console.log(info[0].innerText)
+    </script> -->
+</head>
+<body>
+    <h2 id="title">Dom example</h2>
+    <p class="info">paragraph 1</p>
+    <p class="info">paragraph 2</p>
+    <h3>Tag name example</h3>
+    <div id="box">hello box</div>
+    <button class="btnText">change text button</button>
+    <button class="btnColor">change  button color</button>
+    <button class="btnCreate">create Element</button>
+    <button class="btnRemove">Remove element</button>
+    
+</body>
+<script>
+    let info=document.getElementsByClassName("info");
+    console.log(info[1].innerText)
+    
+    let tagName=document.getElementsByTagName("h2");
+    console.log(tagName[0].innerText)
+
+    let firstInfo=document.querySelector(".info");
+    console.log(firstInfo.innerText)
+
+    let allinfo=document.querySelectorAll(".info");
+    console.log(allinfo.length+"items found")
+
+</script>
+</html>

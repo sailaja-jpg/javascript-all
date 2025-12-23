@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //object creation
+        const student={
+            name:"xyz",
+            age:22,
+            course:"web developmen t"
+        }
+        console.log("object cretaion:", student)
+        //object manipultaion
+        //aaccess property
+        console.log("Studentname:", student.name)
+        //update preoperty
+        student.age=65;
+        console.log("unpdated age:", student.age)
+        //add new paropety
+        student.city="banglore";
+        console.log("city:",student.city)
+        //deleter property
+        delete student.age;
+        console.log("after deleting course:",student)
+        //object methods
+        console.log("keys:",Object.keys(student));
+                console.log("values:",Object.values(student));
+                        console.log("entries:",Object.entries(student));
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

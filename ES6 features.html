@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>ES6 Features</h1>
+    <script>
+        let user={name:"afreen",email:"afreen771@gmail.com",city:"hyderabad",ID:1};
+        //Destructuring
+        let {name,email,city,ID}=user
+        console.log(name);
+        console.log(city);
+        console.log(ID);
+        //spread operator
+        let Cart=["mobile","headphones"];
+        let Updatedcart=[...Cart,"speakers"]
+        console.log(Updatedcart)
+        // //Rest operator
+        function CalculateTotal(...prices){
+            let total=0;
+            for(let price of prices)
+        {
+            total+=price
+        }
+        console.log("TotalBill:",total)
+        }
+        CalculateTotal(100,200,50,60000);
+        // //literals
+        let CustomerName="Tejas";
+        let orderId=1234;
+        let message='hello ${CustomerName}','this is my orderid #${orderId}
+
+        console.log(message);
+
+    </script>
+    
+</body>
+</html>

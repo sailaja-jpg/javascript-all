@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Storage and json</h1>
+    <script>
+        //logical storage
+        //set item
+        localStorage.setItem("name","raju","mohan")
+        localStorage.setItem("age","25");
+        console.log("Saved Name and age in localstorrage")
+        //getitem
+        console.log("Name:",localStorage.getItem("name"));
+        console.log("AGE:",localStorage.getItem("age"))
+        //removeitem
+        localStorage.removeItem("age");
+        console.log("removed name:",localStorage.getItem("age"))
+        //clear
+        localStorage.clear()
+        console.log("clear Date:",localStorage.getItem("name"))
+        //session storage
+        //set item
+        sessionStorage.setItem("id","1001")
+        console.log("my employee id")
+        //get
+        console.log("emp id:",sessionStorage.getItem("id"))
+        //JSON
+        let student={
+            name:"raju",
+            id:123,
+            city:"hyd"
+        }
+
+        //JSON.stringigy()
+        let jsonObj=JSON.stringify(student);
+        console.log("JSON String:",jsonObj)
+        //JSON parse()
+        let jsObject=JSON.parse(jsonObj);
+        console.log("JS Object:",jsObject)
+        //here
+        //storing JSON  in localstorage
+        localStorage.setItem("studentData",jsonObj);
+        console.log("Saved JSON in local storage");
+        //retriving
+        let retrivedStudent=JSON.parse(localStorage.getItem("studentData"))
+        console.log("retrived Student Object:",retrivedStudent);
+        //remove item and clear
+        localStorage.removeItem("studentData");
+        console.log("removed data from localstorage: ",localStorage.getItem("studentData"));
+        localStorage.clear()
+
+        console.log("localstorage cleared...")
+    </script>
+    
+</body>
+</html>

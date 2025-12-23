@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let greet=function(){
+            console.log("this is anonymous function");
+        }
+        greet();
+        function sayHello(){
+            console.log("This is named function");
+
+        }
+        sayHello();
+
+        const addNumbers=function(a,b){
+            console.log("addition result this is function expression",a+b);
+
+        }
+        addNumbers(10,20);
+
+        function square(num){
+            return num*num;
+        }
+        console.log("This is first order function",square(5));
+        
+
+        function (){
+            console.log("IIFE function");
+
+        }
+        ();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

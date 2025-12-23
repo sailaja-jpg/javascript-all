@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=", initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>promises in js</h2>
+    <script>
+        //promise example
+        function checkServerStatus(){
+            return new Promise((resolve,reject)=>{
+                let serverWorking=true;
+                setTimeout(()=>{
+                    if(serverWorking){
+                        resolve("server is working")
+                    }else{
+                        reject("server is working")
+                    }
+                },1000)
+            });
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>FOR LOOP IN CONTROL STRUCTURES</h1>
+    <script>
+        let cart=["mobile","charger","earphones","bluetooth"]
+        for(let i=0;i<cart.length;i++){
+            console.log("Item:",":"+cart[i])
+        }
+        //while loop
+        let stock=3;
+        while(stock>0){
+            console.log("stock left:"+stock)
+            stock--;
+        }
+        //do-while loop
+        let paymentSuccess=false;
+        let tries=0;
+        do{
+            tries++;
+            console.log("try"+tries+":trying Payment")
+            paymentSuccess=true;//assume success
+        }while(paymentSuccess);
+            console.log("paid successfully");
+        
+        //FOR-IN LOOP
+        let user={
+            name:"xyz",
+            city:"chennai",
+            number:"gold"
+        }
+        for(let key in user){
+            console.log(key+":"+user[key]);
+        }
+        //for of loop 
+        let offers=["10 percent offer","free delivery", "100 cashback"]
+        for(let offer of offers){
+            console.log("offer:"+offer)
+        }
+        //break
+        for(let i=1;i<=10;i++){
+            if(i===4){
+                break;
+            }
+            console.log(i)
+        }
+        //continue
+        for(let i=1;i<=10;i++){
+            if(i===4){
+                continue;
+            }
+            console.log(i);
+        }//123_56789 10
+        
+
+    </script>
+    
+</body>
+</html>

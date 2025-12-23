@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let user={name:"Amit",loggedin:'yes he logged in',balance:800,
+            cart:["book","pen","Notes"],paymentmethods:"emi"
+        };
+    // 1)If
+    if(user.loggedin){
+        console.log("Hi"+user.loggedin);
+
+    }
+    // 2)if else
+    if(user.balance>=500)
+    {
+        console.log("you can buy items");
+    }
+    else
+    {
+        console.log("insufficient balalnce");
+    }
+    // 3)else-if
+    let itemprice=300;
+    if(itemprice>1000){
+        console.log("dis is 10%");
+
+    }
+    else if(itemprice>500){
+        console.log("dis is 5%");
+    }
+    else{
+        console.log("no dis");
+    }
+    // 4)nestedif
+    if(user.loggedin)
+    {
+        if(user.paymentmethods==="upi")
+    {
+        console.log("paying via upi")
+
+    }
+    else{
+        console.log("cod")
+    }
+    }
+    // switch
+    switch(user.paymentmethods)
+    {
+        case"upi":
+        console.log("succesful UPI");
+        break;
+        case"card":
+        console.log("successful card payment");
+        break;
+        default:
+            console.log("invalid method");
+
+    }
+
+    //for loop
+    console.log("items in cart(for loop):");
+    let len=cart.length
+    for(let i=0;i<user.len;i++){
+        console.log(user.cart[i]);
+
+    }
+
+    //while loop
+    let countdown=2
+    while(countdown>3)
+{
+    console.log("order confirming in"+countdown);
+}
+//do-while loop
+//  let attempts=1;
+//  do{
+//     console.log("Attempt"+attempts+"------confirmed order");
+//  }
+
+// function hello{
+//     console.log("i have confirmed")
+// }
+
+// function {hiiii
+//     console.log('I have confirmed');
+// }
+    </script>
+</head>
+<body>
+
+    
+</body>
+</html>

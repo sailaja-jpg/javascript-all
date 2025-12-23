@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background-color: lightblue;
+            text-align:center;
+            margin-bottom:10px;
+            border:2px solid navy;
+        }
+        button{
+            margin:5px;
+            padding:8px 12px;
+        }
+    </style>
+
+</head>
+<body>
+    <h1 id="title">DOM Example</h1>
+    <p class="'info">paragraph 1</p>
+    <h3>Tag name example</h3>
+    <div id="box">
+        hello Box
+    </div>
+    <button id="button1">change text button</button>
+    <button id="button2">change color button</button>
+    <button id="button3">create element</button>
+    <button id="button4">remove element</button>
+    
+    
+</body>
+<script>
+        
+        let title=document.getElementById("title");
+        let box=document.getElementById("box");
+        //change text
+        document.getElementByid("button1").addEventListener("click", function()
+        {
+            box.innerText="Text changed, this is changing text by get elements by Id";
+            console.log("Text Changed,hii");
+        }
+    );
+        //change background color
+        document.getElementById("button2").addEventListener("click", function()
+        {
+            box.style.backgroundColor="lightgreen";
+            title.style.color="red";
+            console.log("color changing");
+        });
+        //getelements by class name
+        let info=document.getElementsByClassName("info");
+        console.log("class selection:",info[0])
+    </script>
+    
+</html>

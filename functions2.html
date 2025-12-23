@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // arrow functions
+        const multiply=(a,b)=>
+        console.log("multiplication result",a*b);
+        multiply(4,5);
+        //higher order function
+        function calculate(operation,value){
+            return operation(value);
+        }
+        function square(x){
+            return x*x;
+        }
+        console.log("Higher order function",calculate(square,71));
+        //Nested and callback function
+        function fetchData(callback){
+            setTimeout(()=>{
+                console.log("Data fetched")
+                callback();
+            },2000);
+        }
+        fetchData(()=>console.log("callback function"));
+        //generator function
+        function*numbersGen(){
+            yield 10;
+            yield 20;
+            yield 30;
+        }
+        let gen=numbersGen();
+        console.log(gen.next().value);
+           console.log(gen.next().value);
+              console.log(gen.next().value);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

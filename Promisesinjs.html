@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>promises in js</h2>
+    <script>
+        //promise example
+        function checkServerStatus(){
+            return new Promise((resolve,reject)=>{
+                let serverWorking=true;
+                setTimeout(()=>{
+                    if(serverWorking){
+                        resolve("server is working")
+                    }else{
+                        reject("server is not working")
+                    }
+                },1000)//async after 1 sec
+            });
+        }
+        //using then and catch
+        checkServerStatus()
+        .then((status)=>{
+            console.log("promise then():",status)
+        })
+        .catch((error)=>{
+            console.log("promise catch():",error)
+        })
+        //fetch API
+        fetch("https://jsonplaceholder.typicode.com/albums")
+        .then((response)=>response.json())
+        .then((data)=>{
+            console.log("Fetch API then():",data)
+        })
+        .catch((error)=>console.log("fetch APi:",error))
+        //async and await
+        async function fetchData(){
+            try{
+                let response=await fetch("https://jsonplaceholder.typicode.com/albums");
+                let data=await response.json();
+                console.log("Async/AWAIT/:",data)
+            }
+            catch(error){
+                 console.log("Async/Await/Error:",error)
+            }
+            }
+        //set time out
+        setTimeout(()=>{
+            console.log("set Timeout:this runs after 2 seconds");
+
+        },5000)
+        //settime interval
+        let count=0;
+        let inter=setInterval(()=>{
+            console.log("Interval Timeing")
+            
+        },3000)
+        //repeted execution of function
+
+    </script>
+    
+    
+</body>
+</html>

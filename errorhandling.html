@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Basic error handling in Js</h2>
+    <p> open browser abd go for console to check output</p>
+    <script>
+        //try-catch example
+        try{
+            console.log("Trying to run riskycode...");
+            let num=10;
+            let result=num.UpperCase();//This will cause error
+            console.log(result)
+        }
+        catch(error){
+            console.log("Error Occured:",error.message)
+
+        }
+        //finally example
+        try{
+            console.log("opening file")
+            throw "File not existed"
+        }catch(err){
+            console.log("caught error:",err)
+        }finally{
+            console.log("finally block executed")
+        }
+        //throw
+        function checkAge(age){
+            console.log("check throw here");
+            if(age<18){
+                throw "Age must be 18 above"
+            }
+            return "access granted"
+        }
+        try{
+            console.log(checkAge(5));//This will throw error
+        }catch(e){
+            console.log("custom Error",e)
+        }
+        //debugging with console.log
+        function calculateTotal(price,quantity){
+            console.log("Debug---price=",price);
+            console.log("Debug---quantity=",quantity);
+
+            let total=price+quantity
+            console.log("Debug-----------total",total)
+            return total;
+        }
+        calculateTotal(50,65)
+        //using debugger keyword
+        function add(a,b){
+            debugger;//stops code execution in DevTools
+            return a+b; 
+        }
+        console.log("Add Result",add(5,100))
+    </script>
+</body>
+</html>

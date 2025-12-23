@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let arr=[10,20,30,40,50,60,70,80,90];
+        console.log("original",arr);
+        //push
+        arr.push(100)
+         console.log("push",arr);
+        //  pop
+        arr.pop(100)
+        console.log("pop",arr);
+        //unshift
+        arr.unshift(5)
+        console.log("unshift",arr);
+        arr.shift(5)
+        console.log("shift",arr);
+        // slice
+        arr.slice()
+        console.log("slice",arr.slice(0,5));
+        console.log("slice",arr.slice(1,5));
+        //aplice
+        arr.splice(1,3,25,35,45)
+        console.log("splice",arr);
+        // reverse
+        arr.reverse();
+        console.log("reverse",arr);
+        //sort
+        
+        arr.sort((a,b)=>a-b);
+        console.log("sort",arr);
+        // foreach
+        arr.forEach(x=>console.log("forEach",x))
+        //map
+        let newArr=arr.map(x=>x*20);
+        console.log("map:",newArr);
+        //filter
+        let big=arr.filter(x=>x>20);
+        console.log("filter(>20)",big);
+        //reduce 
+        let sum=arr.reduce((a,b)=>a+b);
+        console.log("reduce sum",sum)
+//join
+        //join
+        console.log("join",arr.join("*"));
+        //some
+        console.log("some(<3):",arr.some(x=> x<3));
+        //every
+        console.log("every(>40):",arr.every(x=> x>40));
+        //includes
+        console.log("includes 5:",arr.includes(5));
+        //indexof
+        console.log("indexof:",arr.indexOf(45));
+        //lastindexof
+        console.log("lastindexof25:",arr.lastIndexOf(25));
+        //concat
+        // arr1=[10,20];
+        let extra=[100,200];
+        console.log("concat:",arr.concat(extra));
+</script>
+</head>
+<body>
+    
+</body>
+</html>

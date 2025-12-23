@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: arial;
+
+        }
+        #hoverBox{
+            width: 200px;
+            height: 80px;
+            background-color: lightblue;
+            text-align: center;
+            margin-top:10px;
+            border-radius: 10px;
+            transition:0.s;
+        }
+        #output{
+            margin-top: 15px;
+            font-size: 10px;
+            color: greenyellow;
+        }
+    </style>
+</head>
+<body>
+    <h2>Events and its depth</h2>
+    <!-- inline event -->
+     <button onclick="inlineclick()">inline click me</button>
+     <!-- property method -->
+      <button id="propBtn">property method click</button>
+      <!-- add event listenr method -->
+       <button id="listenerBtn">Event listenr click</button>
+       <br><br>
+       <p id="output">hii</p>
+       <!-- mouse events -->
+        <div id="hoverBox">Hover Me</div>
+        <br><br>
+        <!-- keyboard events -->
+         <input type="text" id="textInput" placeholder="Type something"><br><br>
+         <!-- submit event-->
+          <form id="myForm">
+            <input type="text" id="nameInput" placeholder="Entet your name"><br><br>
+            <button type="submit">submit</button>
+
+          </form>
+          <p id="output">hii</p>
+    
+</body>
+<script>
+    //inline
+    function inlineclick(){
+        document.getElementById("output").innerText="Inline click event triggered"
+        console.log("inline click");
+    }
+    document.getElementById("propBtn").onclick=function(){
+        console.log("This is property method");
+    }
+    document.getElementById("listenerBtn").addEventListener("click",function(){
+        console.log("hi i am event");
+    }
+    
+);
+//mouse and mousehover
+    // let box=document.getElementById("hoverBox");
+    hoverBox.addEventListener("mouseover",function(event){
+        hoverBox.style.background="orange";
+        document.getElementById("output").innerText="Mouseover Event Fired(Event:"+event.type+")";
+        console.log("hii i am mouse and hover");
+    });
+    hoverBox.addEventListener("mouseout",function(event)
+{
+    hoverBox.style.background="red"
+});
+    // hoverBox.style.background="orange";
+    // document.getElementById("output").innerText="Mouse Events";
+   // key board events
+    document.getElementById("textInput")
+    addEventListener("keydown",function(e){
+        document.getElementById("output").innerText="You Pressed:"+e.key;
+        console.log("i am keyboard event")
+    })
+    // form submit
+    document.getElementById("myForm")
+    .addEventListener("submit",function(e){
+        e.preventDefault();//avoid page reload
+        let name= document.getElementById("nameInput").value;
+        document.getElementById("output").innerText="FORM SUBMITTED Name:"+name+"(Event:"+e.type+")";
+        console.log("hi its done");
+    });
+</script>
+ </html>
